@@ -1,0 +1,28 @@
+--- Research Output ---
+Timestamp: 2026-08-11 11:15:22
+
+Topic: India Population
+Summary: India's current population is estimated to be approximately 1.45 billion to 1.46 billion people, making it the most populous country in the world, accounting for roughly 17.8% to 18% of the global population. Projections estimate the population to reach around 1.47 billion by 2026, with a median age of approximately 30.2 years.
+Sources: Worldometers, UN Population Statistics, and global demographic databases.
+Tools Used: Google Search, Save Text to File tool.
+
+--- Research Output ---
+Timestamp: 2026-08-11 12:04:21
+
+Types of Guitars Research Summary:
+1. Steel-string Acoustic Guitar
+2. Classical/Nylon-string Guitar
+3. Electric Guitar
+4. Bass Guitar
+5. Semi-acoustic / Hollow-body / Electro-acoustic variants.
+
+--- Research Output ---
+Timestamp: 2026-08-11 12:06:35
+
+Types of Guitars Research Summary:
+1. Acoustic Guitar: Features a hollow wooden body that projects sound acoustically. Includes dreadnought, parlour, and 12-string variants. Uses steel strings.
+2. Classical Guitar: Uses nylon strings and has a wider, flat fretboard. Ideal for fingerstyle and classical music.
+3. Electric Guitar: Uses magnetic pickups to convert string vibration into electrical signals. Requires an amplifier. Solid-body, semi-hollow, and hollow-body designs exist.
+4. Bass Guitar: Typically has four or more thick strings, tuned lower to lay down the rhythmic and harmonic foundation. Available in both electric and acoustic versions.
+5. Specialized Guitars: Includes flamenco guitars, resonator guitars, archtop guitars, and lap steel guitars.
+
